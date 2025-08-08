@@ -6,8 +6,7 @@ const path = require("path");
 const bodyParser = require("body-parser");
 const csv = require("csv-parser");
 const multer = require("multer");
-const fs = require("fs");
-const { textSpanIsEmpty } = require("typescript");
+const fs =require("fs");
 
 // express app
 const app = express();
